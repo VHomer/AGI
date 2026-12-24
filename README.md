@@ -13,7 +13,7 @@
 - [内容地图](#内容地图)
 - [五条基本判断](#五条基本判断)
 - [怎么读这个仓库](#怎么读这个仓库)
-- [文明六库](#文明六库)
+- [文明八库](#文明八库)
 - [参考与声明](#参考与声明)
 
 ## 30 秒版本
@@ -69,7 +69,7 @@
 - 关心风险：04 + 05。
 - 想行动：06 + 07。
 
-## 文明六库
+## 文明八库
 
 | # | 仓库 | 主题 | 一句话 |
 | --- | --- | --- | --- |
@@ -77,8 +77,10 @@
 | 2 | [勿以恶小而为之](https://github.com/VHomer/no-small-evil) | 底线伦理 | 阻止微小之恶的复利 |
 | 3 | [开卷有益](https://github.com/VHomer/read-great-books) | 阅读学习 | 一张世界阅读地图 |
 | 4 | **AGI**（本仓库） | 未来智能 | 理解通用人工智能 |
-| 5 | [人类伟大的工程](https://github.com/VHomer/great-engineering) | 物质文明 | 文明如何建造世界 |
-| 6 | [人类伟大的艺术](https://github.com/VHomer/great-art) | 精神文明 | 人类如何看见美 |
+| 5 | [人类伟大的科学发现](https://github.com/VHomer/great-science) | 知识边界 | 人类如何读懂世界 |
+| 6 | [人类伟大的工程](https://github.com/VHomer/great-engineering) | 物质文明 | 文明如何建造世界 |
+| 7 | [自然界的奇迹](https://github.com/VHomer/great-nature) | 生命与地球 | 演化如何创造奇观 |
+| 8 | [人类伟大的艺术](https://github.com/VHomer/great-art) | 精神文明 | 人类如何看见美 |
 
 ## 参考与声明
 
